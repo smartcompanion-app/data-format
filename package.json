@@ -1,0 +1,16 @@
+{
+  "name": "smartcompanion-sample-data",
+  "private": true,
+  "type": "module",
+  "description": "Builds the maps of the examples, see the README",
+  "scripts": {
+    "map:leon": "node scripts/leon-map.mjs examples/v1.2/leon",
+    "map:animals": "node scripts/animals-map.mjs examples/v1.2/animals/assets/map-1.pmtiles"
+  },
+  "devDependencies": {
+    "@mapbox/vector-tile": "2.0.5",
+    "@protomaps/basemaps": "5.7.2",
+    "pbf": "4.0.2",
+    "pmtiles": "4.5.0"
+  }
+}

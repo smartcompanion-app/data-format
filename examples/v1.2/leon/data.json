@@ -1,0 +1,453 @@
+{
+  "checksum": "365784568462",
+  "languages": [
+    {
+      "title": "Deutsch",
+      "language": "de"
+    }
+  ],
+  "texts": [
+    {
+      "language": "de",
+      "key": "menu-overview",
+      "value": "Übersicht"
+    },
+    {
+      "language": "de",
+      "key": "menu-selection",
+      "value": "Auswahl"
+    },
+    {
+      "language": "de",
+      "key": "no-internet",
+      "value": "Keine Internetverbindung"
+    },
+    {
+      "language": "de",
+      "key": "try-again",
+      "value": "Wiederholen"
+    },
+    {
+      "language": "de",
+      "key": "enter-pin",
+      "value": "Bitte geben Sie den PIN-Code ein, den Sie im Ticketshop erhalten haben."
+    },
+    {
+      "language": "de",
+      "key": "pin-error",
+      "value": "Der eingegebene PIN-Code ist falsch."
+    },
+    {
+      "language": "de",
+      "key": "menu-share-app",
+      "value": "Audioguide empfehlen"
+    },
+    {
+      "language": "de",
+      "key": "menu-map",
+      "value": "Karte"
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "language": "de",
+      "number": "1",
+      "title": "Einblick in meine Heimat",
+      "subtitle": "",
+      "description": "Setzen Sie sich Ihre Kopfhörer auf und hören Sie sich meine Tour über die Dorfgemeinde 'Bruck an der Großglocknerstraße' an. Es gibt natürlich viel mehr Sehenswertes, aber die gehören zu meinen favourites. Viel Spaß!",
+      "audios": [
+        "a1de"
+      ],
+      "images": [
+        "i11",
+        "i12"
+      ],
+      "latitude": 47.285164,
+      "longitude": 12.828902
+    },
+    {
+      "id": "s2",
+      "language": "de",
+      "number": "2",
+      "title": "Bruck-Fusch Bahnhof",
+      "subtitle": "",
+      "description": "Wir starten unsere Reise am \"Knotenpunkt\" der Dorfgemeinde. Vor dem Bahnhof befindet sich ein Café, die Volks- und Hauptschule und das Hotel Gasthof Post. Alle Stationen sind zu Fuß erreichbar.",
+      "audios": [
+        "a2de"
+      ],
+      "images": [
+        "i21",
+        "i22"
+      ],
+      "latitude": 47.284611,
+      "longitude": 12.828399
+    },
+    {
+      "id": "s3",
+      "language": "de",
+      "number": "3",
+      "title": "Das Gemeindezentrum",
+      "subtitle": "",
+      "description": "Weiß, edel und viel Glas. Der Mittelpunkt des Geschehens. Die Gemeinde hat alles im Blick und im Griff.",
+      "audios": [
+        "a3de"
+      ],
+      "images": [
+        "i31",
+        "i32"
+      ],
+      "latitude": 47.286279,
+      "longitude": 12.824767
+    },
+    {
+      "id": "s4",
+      "language": "de",
+      "number": "4",
+      "title": "Die Marienkirche",
+      "subtitle": "",
+      "description": "Hier rede ich über eine unserer Kirchen aus dem 17 Jahrhundert. Wenn Sie mehr erfahren wollen, besuchen Sie doch die offizielle Homepage der Gemeinde.",
+      "audios": [
+        "a4de"
+      ],
+      "images": [
+        "i41",
+        "i42"
+      ],
+      "latitude": 47.286388,
+      "longitude": 12.823829
+    },
+    {
+      "id": "s5",
+      "language": "de",
+      "number": "5",
+      "title": "Gasthof Lukashansl",
+      "subtitle": "",
+      "description": "Gasthof und Sporthotel. Ein großer Werdegang von einer Alm zum Hotel.",
+      "audios": [
+        "a5de"
+      ],
+      "images": [
+        "i51",
+        "i52"
+      ],
+      "latitude": 47.287663,
+      "longitude": 12.824471
+    },
+    {
+      "id": "s6",
+      "language": "de",
+      "number": "6",
+      "title": "Schloss Fischhorn",
+      "subtitle": "",
+      "description": "Das enorme Anwesen ist seit langem unbewohnt, dient aber mit ihren Räumlichkeiten für diverse Vernissagen und Ausstellungen. Ganz beliebt bei den Einheimischen ist die Krippenausstellung im Winter.",
+      "audios": [
+        "a6de"
+      ],
+      "images": [
+        "i61",
+        "i62"
+      ],
+      "latitude": 47.288505,
+      "longitude": 12.814623
+    },
+    {
+      "id": "s7",
+      "language": "de",
+      "number": "7",
+      "title": "Das Dieselkino",
+      "subtitle": "",
+      "description": "Ganz groß und modern. Ein weiterer Standort des großen Franchises nimmt seinen Platz mit 5 Kinosälen in Bruck ein.",
+      "audios": [
+        "a7de"
+      ],
+      "images": [
+        "i71",
+        "i72"
+      ],
+      "latitude": 47.286181,
+      "longitude": 12.809477
+    },
+    {
+      "id": "s8",
+      "language": "de",
+      "number": "8",
+      "title": "Das Woferlgut",
+      "subtitle": "",
+      "description": "4 Sterne, eigener See, 10 Millionen Euro Schwimmbad und riesen Kampingplatz. Luxusreise mit Stil im Woferlgut.",
+      "audios": [
+        "a8de"
+      ],
+      "images": [
+        "i81",
+        "i82"
+      ],
+      "latitude": 47.283671,
+      "longitude": 12.816775
+    },
+    {
+      "id": "s9",
+      "language": "de",
+      "number": "9",
+      "title": "Rodelbahn Kohlschnait",
+      "subtitle": "",
+      "description": "Kohlschnait hat viel mehr zu bieten als eine Rodelbahn. Berg-Urlaub im Naturschutzgebiet und kulinarische Erlebnisse in Bruck.",
+      "audios": [
+        "a9de"
+      ],
+      "images": [
+        "i91",
+        "i92"
+      ],
+      "latitude": 47.277166,
+      "longitude": 12.85123
+    },
+    {
+      "id": "s10",
+      "language": "de",
+      "number": "10",
+      "title": "Danke fürs Zuhören!",
+      "subtitle": "",
+      "description": "Jetzt haben Sie etwas über meinen Heimatort erfahren. Ich hoffe ich habe Ihnen damit genüge getan. Wenn Sie noch mehr erfahren wollen, besuchen Sie doch einfach die WebSite meiner Gemeinde. Vielleicht überlegen Sie das nächste Mal Urlaub in Bruck zu machen!",
+      "audios": [
+        "a10de"
+      ],
+      "images": [
+        "i101",
+        "i102"
+      ],
+      "latitude": 47.286553,
+      "longitude": 12.82438
+    }
+  ],
+  "assets": [
+    {
+      "id": "a1de",
+      "filename": "a1de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a1de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a2de",
+      "filename": "a2de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a2de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a3de",
+      "filename": "a3de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a3de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a4de",
+      "filename": "a4de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a4de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a5de",
+      "filename": "a5de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a5de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a6de",
+      "filename": "a6de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a6de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a7de",
+      "filename": "a7de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a7de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a8de",
+      "filename": "a8de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a8de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a9de",
+      "filename": "a9de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a9de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "a10de",
+      "filename": "a10de.mp3",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/a10de.mp3",
+      "language": "de"
+    },
+    {
+      "id": "i11",
+      "filename": "i11.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i11.png"
+    },
+    {
+      "id": "i12",
+      "filename": "i12.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i12.png"
+    },
+    {
+      "id": "i21",
+      "filename": "i21.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i21.png"
+    },
+    {
+      "id": "i22",
+      "filename": "i22.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i22.png"
+    },
+    {
+      "id": "i31",
+      "filename": "i31.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i31.png"
+    },
+    {
+      "id": "i32",
+      "filename": "i32.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i32.png"
+    },
+    {
+      "id": "i41",
+      "filename": "i41.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i41.png"
+    },
+    {
+      "id": "i42",
+      "filename": "i42.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i42.png"
+    },
+    {
+      "id": "i51",
+      "filename": "i51.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i51.png"
+    },
+    {
+      "id": "i52",
+      "filename": "i52.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i52.png"
+    },
+    {
+      "id": "i61",
+      "filename": "i61.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i61.png"
+    },
+    {
+      "id": "i62",
+      "filename": "i62.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i62.png"
+    },
+    {
+      "id": "i71",
+      "filename": "i71.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i71.png"
+    },
+    {
+      "id": "i72",
+      "filename": "i72.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i72.png"
+    },
+    {
+      "id": "i81",
+      "filename": "i81.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i81.png"
+    },
+    {
+      "id": "i82",
+      "filename": "i82.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i82.png"
+    },
+    {
+      "id": "i91",
+      "filename": "i91.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i91.png"
+    },
+    {
+      "id": "i92",
+      "filename": "i92.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i92.png"
+    },
+    {
+      "id": "i101",
+      "filename": "i101.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i101.png"
+    },
+    {
+      "id": "i102",
+      "filename": "i102.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/i102.png"
+    },
+    {
+      "id": "map",
+      "filename": "map-1-map.pmtiles",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/map.pmtiles"
+    },
+    {
+      "id": "map-style",
+      "filename": "map-1-style.json",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/style.json"
+    },
+    {
+      "id": "map-font-regular-0-255",
+      "filename": "map-1-fonts-noto-sans-regular-0-255.pbf",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/fonts/Noto%20Sans%20Regular/0-255.pbf"
+    },
+    {
+      "id": "map-font-medium-0-255",
+      "filename": "map-1-fonts-noto-sans-medium-0-255.pbf",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/fonts/Noto%20Sans%20Medium/0-255.pbf"
+    },
+    {
+      "id": "map-font-italic-0-255",
+      "filename": "map-1-fonts-noto-sans-italic-0-255.pbf",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/fonts/Noto%20Sans%20Italic/0-255.pbf"
+    },
+    {
+      "id": "map-sprite-light-json",
+      "filename": "map-1-sprites-light.json",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/sprites/light.json"
+    },
+    {
+      "id": "map-sprite-light-png",
+      "filename": "map-1-sprites-light.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/sprites/light.png"
+    },
+    {
+      "id": "map-sprite-light-2x-json",
+      "filename": "map-1-sprites-light-2x.json",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/sprites/light@2x.json"
+    },
+    {
+      "id": "map-sprite-light-2x-png",
+      "filename": "map-1-sprites-light-2x.png",
+      "externalUrl": "https://smartcompanion-app.github.io/data-format/leon/assets/map-1/sprites/light@2x.png"
+    }
+  ],
+  "share": "https://smartcompanion-app.github.io/audioguide-app/leon/",
+  "map": {
+    "asset": "map",
+    "bounds": {
+      "north": 47.291,
+      "south": 47.2745,
+      "east": 12.855,
+      "west": 12.806
+    },
+    "minZoom": 13,
+    "maxZoom": 19,
+    "attribution": "<a href=\"https://github.com/protomaps/basemaps\">Protomaps</a> &copy; <a href=\"https://openstreetmap.org/copyright\">OpenStreetMap</a>",
+    "style": "map-style",
+    "styleFiles": [
+      "map-font-regular-0-255",
+      "map-font-medium-0-255",
+      "map-font-italic-0-255",
+      "map-sprite-light-json",
+      "map-sprite-light-png",
+      "map-sprite-light-2x-json",
+      "map-sprite-light-2x-png"
+    ]
+  }
+}
