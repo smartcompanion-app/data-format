@@ -14,4 +14,6 @@ jobs:
         run: pip install check-jsonschema
 
       - name: Validate examples
-        run: check-jsonschema --schemafile schema/v1.1/schema.json examples/v1.1/*/data.json
+        run: |
+          check-jsonschema --schemafile schema/v1.1/schema.json examples/v1.1/*/data.json
+          check-jsonschema --schemafile schema/v1.2/schema.json examples/v1.2/*/data.json
